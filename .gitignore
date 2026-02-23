@@ -1,0 +1,35 @@
+# System Files
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Office Temp Files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+*.tmp
+
+# Common Heavy Books (Copyright protection)
+*Rosen*.pdf
+*Grimaldi*.pdf
+*Burden*.pdf
+*Silberschatz*.pdf
+*Deitel*.pdf
+*Tanenbaum*.pdf
+
+# Binaries/Archives
+*.rar
+*.zip
+*.7z
+*.exe
+*.o
+*.obj
+*.class
+
+# Node / Python / Misc
+node_modules/
+__pycache__/
+*.pyc
+.env
+Tran4EDREDCOM.pdf
+Tran4EDREDCOM.pdf
